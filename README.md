@@ -2,7 +2,7 @@
 
 A tiny macOS menu bar app that makes a **PS5 DualSense controller usable over Bluetooth** in games where it is detected but does nothing, by turning controller input into keyboard presses.
 
-Works with any game that can be played with a keyboard. You pick the games from the menu.
+Works with any game that can be played with a keyboard.
 
 > This is a temporary workaround for what looks like a macOS bug. If a macOS update fixes Bluetooth DualSense input, you no longer need it.
 
@@ -28,9 +28,9 @@ Games whose engines read controllers through plain HID elements (for example Gam
 
 ## How PadToKeys works
 
-PadToKeys reads the controller through Apple's GameController framework, which still works, and presses keyboard keys instead. It only does this while one of the games you picked is the frontmost app, so it never types into other apps.
+PadToKeys reads the controller through Apple's GameController framework, which still works, and presses keyboard keys instead. The keys go to whichever app is in front, so the controller also works as arrow keys and Z/X/C outside games. Quit PadToKeys from its menu when you don't want that.
 
-Default mapping (arrows + Z/X/C, a layout many indie games use):
+Every button can be remapped in a settings window (see [Customizing buttons](#customizing-buttons)). Default mapping (arrows + Z/X/C, a layout many indie games use):
 
 | Controller | Key | Usually |
 |---|---|---|
@@ -53,36 +53,52 @@ It also:
 ## Build and run
 
 ```bash
-./build.sh
+bash build.sh
 open PadToKeys.app
 ```
 
-On first launch macOS asks for **Accessibility** access. PadToKeys needs it to press keys for the game. Enable it in **System Settings → Privacy & Security → Accessibility → PadToKeys**.
+On first launch macOS asks for **Accessibility** access. PadToKeys needs it to press keys for the game. Enable it in **System Settings → Privacy & Security → Accessibility → PadToKeys** (**Open System Settings** in its menu opens that page).
 
-A 🎮 icon appears in the menu bar. The menu is in English, or in Russian if your Mac is set to Russian.
+A 🎮 icon appears in the menu bar. PadToKeys speaks English, Russian, German, French, Spanish, Japanese and Simplified Chinese: it uses your Mac's language if it is one of these, and English otherwise. To pick a different language just for PadToKeys, use **System Settings → General → Language & Region → Applications**.
 
-## Choosing games
+## Using it
 
-1. Open your game so it is the frontmost window.
-2. Click 🎮 in the menu bar and choose **Use with “Game Name”**. A checkmark means it is on.
+Connect the controller over Bluetooth, open your game and play. There is nothing to pick: PadToKeys sends keys to the window that is in front.
 
-Do the same again to turn a game off. You can add as many games as you like.
+The top of the menu shows the controller's name in bold. When PadToKeys is not working, **Not working** appears next to it and the line below says why: not connected, or connected by USB. Until access is granted, the menu only says **Permission required** and offers **Open System Settings** and **Quit**.
 
-The menu also shows the status and lets you turn PadToKeys off or quit. A dot after the icon (🎮·) means it is waiting: no selected game is in front, the controller is on USB, or access has not been granted yet.
+The 🎮 icon in the menu bar is faded while no controller is connected and at full strength once one is.
 
 To start it automatically, add `PadToKeys.app` in **System Settings → General → Login Items**.
 
 Note: the build is signed ad hoc, so after every rebuild macOS treats it as a new app and you need to grant Accessibility access again.
 
-## Changing the keys
+## Customizing buttons
 
-The keys are set at the top of [`main.m`](main.m), and the button mapping is in `tick`. Key codes are macOS virtual key codes. Run `./build.sh` again after changing them.
+Click 🎮 and choose **Settings…** (or open `PadToKeys.app` again while it's running). The window lists every DualSense control: D-pad, both sticks (each direction separately), Cross, Circle, Square, Triangle, L1/R1, L2/R2, L3/R3, Options, Create and the touchpad click.
+
+- Press a button on the controller and its row lights up, so you can see which one is which.
+- To assign a key, click the field next to a control, then press any key on the keyboard (modifiers like Shift work too). Click the field again to cancel.
+- To remove a key from a control, right-click (or Control-click) its field and choose **Remove key**. **Reset to defaults** brings back the default layout.
+
+Several controls can share a key. The mapping is saved automatically.
+
+### Xbox and other controllers
+
+PadToKeys reads any controller macOS supports, not only the DualSense. **Controller type** at the top of the window picks the button names:
+
+- **Automatic** (default): follows the connected controller. An Xbox controller shows Xbox names, anything else shows PlayStation names.
+- **PlayStation** or **Xbox**: set by hand.
+
+With Xbox names the window shows A, B, X, Y, LB/RB, LT/RT, LS/RS, View and Menu, and hides the touchpad row. Keys are tied to the button's position, so switching keeps your mapping: A = Cross, B = Circle, X = Square, Y = Triangle.
 
 ## Limitations
 
-- The stick is digital (arrow keys are either pressed or not). There is no analog movement, camera stick or trigger pressure.
+- Sticks and triggers are digital (a key is either pressed or not). There is no analog movement, mouse-look or trigger pressure.
+- One key layout for everything (no per-game profiles yet).
 - Only works for games that can be played with a keyboard.
-- If a game *does* read the controller correctly, it gets both controller and keyboard input. Only pick games where the controller is broken.
+- Keys go to any app in front, not only games. Quit PadToKeys when you are not playing.
+- If a game *does* read the controller correctly, it gets both controller and keyboard input. Quit PadToKeys while playing it. Xbox controllers are not affected by the DualSense Bluetooth problem, so most games already read them directly.
 - The PS button still opens Apple's Games app (a macOS feature, not related to this tool).
 
 ## Why not a "real" fix?
