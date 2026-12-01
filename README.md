@@ -1,8 +1,10 @@
 # PadToKeys
 
-A tiny macOS menu bar app that makes a **PS5 DualSense controller usable over Bluetooth** in games where it is detected but does nothing, by turning controller input into keyboard presses.
+A tiny macOS menu bar app that **turns game controller input into keyboard keys**. It was made for the **PS5 DualSense over Bluetooth**, which macOS still detects but many games can no longer read, and it works with Xbox and any other controller macOS supports.
 
 Works with any game that can be played with a keyboard.
+
+**[Download PadToKeys](https://github.com/mostovera/PadToKeys/releases/latest)** (.dmg, macOS 12 or later), then follow [Install](#install).
 
 > This is a temporary workaround for what looks like a macOS bug. If a macOS update fixes Bluetooth DualSense input, you no longer need it.
 
@@ -28,16 +30,9 @@ Games whose engines read controllers through plain HID elements (for example Gam
 
 ## How PadToKeys works
 
-PadToKeys reads the controller through Apple's GameController framework, which still works, and presses keyboard keys instead. The keys go to whichever app is in front, so the controller also works as arrow keys and Z/X/C outside games. Quit PadToKeys from its menu when you don't want that.
+PadToKeys reads the controller through Apple's GameController framework, which still works, and presses keyboard keys instead. The keys go to whichever app is in front, so the controller presses keys outside games too. Quit PadToKeys from its menu when you don't want that.
 
-Every button can be remapped in a settings window (see [Customizing buttons](#customizing-buttons)). Default mapping (arrows + Z/X/C, a layout many indie games use):
-
-| Controller | Key | Usually |
-|---|---|---|
-| D-pad / left stick | Arrow keys | Move |
-| Cross | Z | Confirm |
-| Circle, Square | X | Cancel |
-| Triangle, Options | C | Menu |
+You choose which key each button presses, to match the controls of your game (see [Customizing buttons](#customizing-buttons)).
 
 It also:
 
@@ -47,28 +42,17 @@ It also:
 
 ## Requirements
 
-- macOS 12 or later, on Apple Silicon or Intel. Tested on macOS 27.2.1, Apple Silicon (M1 Pro), DualSense over Bluetooth, with a GameMaker game.
+- macOS 12 or later, on Apple Silicon or Intel. Tested on macOS 27.2.1, Apple Silicon (M1 Pro), DualSense over Bluetooth, with a GameMaker game. The Intel version is built from the same code but has not been tried on an Intel Mac.
 
 ## Install
 
 1. Download **PadToKeys-1.0.dmg** from [Releases](https://github.com/mostovera/PadToKeys/releases/latest), open it and drag **PadToKeys** into **Applications**.
-2. Open PadToKeys from Applications. It is not signed with a paid Apple developer account, so the first time macOS says it cannot verify the app. Click **Done**, open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to PadToKeys.
+2. Open PadToKeys from Applications. It is not signed with a paid Apple developer account, so the first time macOS says it cannot verify the app. Close that message, open **System Settings → Privacy & Security** (on macOS 12–14: **System Preferences → Security & Privacy**), scroll down and click **Open Anyway** next to PadToKeys.
 3. macOS asks for **Accessibility** access. PadToKeys needs it to press keys for the game. Enable it in **System Settings → Privacy & Security → Accessibility → PadToKeys** (**Open System Settings** in its menu opens that page). Every app that presses keys for other apps needs this, however it is installed.
 
 A 🎮 icon appears in the menu bar. PadToKeys speaks English, Russian, German, French, Spanish, Japanese and Simplified Chinese: it uses your Mac's language if it is one of these, and English otherwise. To pick a different language just for PadToKeys, use **System Settings → General → Language & Region → Applications**.
 
 To update, replace the app in Applications with the new version. macOS treats it as a new app, so remove PadToKeys from the Accessibility list with **−** and allow it again.
-
-## Build from source
-
-Needs Xcode Command Line Tools: `xcode-select --install`
-
-```bash
-bash build.sh
-open PadToKeys.app
-```
-
-The build is signed ad hoc, so after every rebuild macOS treats it as a new app and you need to grant Accessibility access again.
 
 ## Using it
 
@@ -80,9 +64,11 @@ The 🎮 icon in the menu bar is faded while no controller is connected and at f
 
 To start it automatically, add PadToKeys in **System Settings → General → Login Items**.
 
+To uninstall, quit PadToKeys, move it from Applications to the Trash and remove it from the Accessibility list with **−**.
+
 ## Customizing buttons
 
-Click 🎮 and choose **Settings…** (or open `PadToKeys.app` again while it's running). The window lists every DualSense control: D-pad, both sticks (each direction separately), Cross, Circle, Square, Triangle, L1/R1, L2/R2, L3/R3, Options, Create and the touchpad click.
+Click 🎮 and choose **Settings…** (or open PadToKeys again while it's running). The window lists every DualSense control: D-pad, both sticks (each direction separately), Cross, Circle, Square, Triangle, L1/R1, L2/R2, L3/R3, Options, Create and the touchpad click.
 
 - Press a button on the controller and its row lights up, so you can see which one is which.
 - To assign a key, click the field next to a control, then press any key on the keyboard (modifiers like Shift work too). Click the field again to cancel.
@@ -111,6 +97,17 @@ With Xbox names the window shows A, B, X, Y, LB/RB, LT/RT, LS/RS, View and Menu,
 ## Why not a "real" fix?
 
 A proper fix would be a virtual gamepad that all games see as a normal controller. macOS only allows that for apps with a special entitlement that Apple grants to approved developers. Creating one without it is refused by the kernel ("not entitled"). The real fix has to come from Apple or from the game engines, so consider filing a report with **Feedback Assistant**.
+
+## Build from source
+
+Needs Xcode Command Line Tools: `xcode-select --install`
+
+```bash
+bash build.sh
+open PadToKeys.app
+```
+
+The build is signed ad hoc, so after every rebuild macOS treats it as a new app and you need to grant Accessibility access again.
 
 ## License
 
