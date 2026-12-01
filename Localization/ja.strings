@@ -1,0 +1,132 @@
+/* PadToKeys: ja. Keys are the English text in main.m. */
+
+/* ---- Menu bar menu ---- */
+
+/* Button that opens System Settings at Accessibility */
+"Open System Settings" = "システム設定を開く";
+
+/* Opens the settings window */
+"Settings…" = "設定…";
+
+/* Quits the app */
+"Quit" = "終了";
+
+/* Menu header when no controller is connected */
+"Controller" = "コントローラ";
+
+/* Grey text right of the controller name */
+"Not working" = "停止中";
+
+/* Accessibility access has not been granted yet */
+"Permission required" = "許可が必要です";
+
+/* No controller connected */
+"Not connected" = "未接続";
+
+/* Controller plugged in by cable; the game reads it itself */
+"Paused: connected by USB" = "一時停止中：USB接続";
+
+/* Status (log only) */
+"Working" = "動作中";
+
+/* ---- Settings window ---- */
+
+/* Window title */
+"Settings" = "設定";
+
+/* Label before the PlayStation/Xbox choice */
+"Controller type:" = "コントローラの種類：";
+
+/* Button labels follow the connected controller */
+"Automatic" = "自動";
+
+/* %@ is Xbox or PlayStation */
+"Automatic (%@)" = "自動（%@）";
+
+/* Group header */
+"D-pad" = "方向パッド";
+
+/* Group header: Cross/Circle/Square/Triangle or A/B/X/Y */
+"Face buttons" = "アクションボタン";
+
+/* Group header */
+"Left stick" = "左スティック";
+
+/* Group header */
+"Right stick" = "右スティック";
+
+/* Group header, Xbox: LB/RB/LT/RT */
+"Bumpers and triggers" = "バンパーとトリガー";
+
+/* Group header, PlayStation: L1/R1/L2/R2 */
+"Shoulders and triggers" = "L/Rボタンとトリガー";
+
+/* Group header: Options, Create, touchpad */
+"Other" = "その他";
+
+/* Button */
+"Reset to defaults" = "デフォルトに戻す";
+
+/* Tooltip of a key field */
+"Click to assign a key. Right-click to remove it." = "クリックしてキーを割り当てます。右クリックで解除します。";
+
+/* Context menu of a key field */
+"Remove key" = "キーを解除";
+
+/* Shown in a key field while waiting for a key */
+"Press a key…" = "キーを押してください…";
+
+/* ---- Controller buttons ---- */
+
+/* Direction */
+"Up" = "上";
+
+/* Direction */
+"Down" = "下";
+
+/* Direction */
+"Left" = "左";
+
+/* Direction */
+"Right" = "右";
+
+/* PlayStation button */
+"Cross ✕" = "バツ ✕";
+
+/* PlayStation button */
+"Circle ○" = "マル ○";
+
+/* PlayStation button */
+"Square □" = "シカク □";
+
+/* PlayStation button */
+"Triangle △" = "サンカク △";
+
+/* Pressing the left stick in */
+"L3 (left stick click)" = "L3（左スティック押し込み）";
+
+/* Pressing the right stick in */
+"R3 (right stick click)" = "R3（右スティック押し込み）";
+
+/* Xbox: pressing the left stick in */
+"LS (left stick click)" = "LS（左スティック押し込み）";
+
+/* Xbox: pressing the right stick in */
+"RS (right stick click)" = "RS（右スティック押し込み）";
+
+/* DualSense touchpad pressed */
+"Touchpad click" = "タッチパッドボタン";
+
+/* Xbox Menu button */
+"Menu ☰" = "メニュー ☰";
+
+/* Xbox View button */
+"View ⧉" = "ビュー ⧉";
+
+/* ---- Keyboard keys ---- */
+
+/* Space bar */
+"Space" = "スペース";
+
+/* Right-hand modifier key; %@ is e.g. ⇧ Shift */
+"%@ (right)" = "%@（右）";

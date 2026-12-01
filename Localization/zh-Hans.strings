@@ -1,0 +1,132 @@
+/* PadToKeys: zh-Hans. Keys are the English text in main.m. */
+
+/* ---- Menu bar menu ---- */
+
+/* Button that opens System Settings at Accessibility */
+"Open System Settings" = "打开系统设置";
+
+/* Opens the settings window */
+"Settings…" = "设置…";
+
+/* Quits the app */
+"Quit" = "退出";
+
+/* Menu header when no controller is connected */
+"Controller" = "游戏手柄";
+
+/* Grey text right of the controller name */
+"Not working" = "未运行";
+
+/* Accessibility access has not been granted yet */
+"Permission required" = "需要权限";
+
+/* No controller connected */
+"Not connected" = "未连接";
+
+/* Controller plugged in by cable; the game reads it itself */
+"Paused: connected by USB" = "已暂停：通过 USB 连接";
+
+/* Status (log only) */
+"Working" = "运行中";
+
+/* ---- Settings window ---- */
+
+/* Window title */
+"Settings" = "设置";
+
+/* Label before the PlayStation/Xbox choice */
+"Controller type:" = "手柄类型：";
+
+/* Button labels follow the connected controller */
+"Automatic" = "自动";
+
+/* %@ is Xbox or PlayStation */
+"Automatic (%@)" = "自动（%@）";
+
+/* Group header */
+"D-pad" = "方向键";
+
+/* Group header: Cross/Circle/Square/Triangle or A/B/X/Y */
+"Face buttons" = "动作按钮";
+
+/* Group header */
+"Left stick" = "左摇杆";
+
+/* Group header */
+"Right stick" = "右摇杆";
+
+/* Group header, Xbox: LB/RB/LT/RT */
+"Bumpers and triggers" = "缓冲键和扳机键";
+
+/* Group header, PlayStation: L1/R1/L2/R2 */
+"Shoulders and triggers" = "肩键和扳机键";
+
+/* Group header: Options, Create, touchpad */
+"Other" = "其他";
+
+/* Button */
+"Reset to defaults" = "恢复默认设置";
+
+/* Tooltip of a key field */
+"Click to assign a key. Right-click to remove it." = "点按以分配按键。右键点按可移除。";
+
+/* Context menu of a key field */
+"Remove key" = "移除按键";
+
+/* Shown in a key field while waiting for a key */
+"Press a key…" = "请按一个键…";
+
+/* ---- Controller buttons ---- */
+
+/* Direction */
+"Up" = "上";
+
+/* Direction */
+"Down" = "下";
+
+/* Direction */
+"Left" = "左";
+
+/* Direction */
+"Right" = "右";
+
+/* PlayStation button */
+"Cross ✕" = "叉键 ✕";
+
+/* PlayStation button */
+"Circle ○" = "圆圈键 ○";
+
+/* PlayStation button */
+"Square □" = "方块键 □";
+
+/* PlayStation button */
+"Triangle △" = "三角键 △";
+
+/* Pressing the left stick in */
+"L3 (left stick click)" = "L3（按下左摇杆）";
+
+/* Pressing the right stick in */
+"R3 (right stick click)" = "R3（按下右摇杆）";
+
+/* Xbox: pressing the left stick in */
+"LS (left stick click)" = "LS（按下左摇杆）";
+
+/* Xbox: pressing the right stick in */
+"RS (right stick click)" = "RS（按下右摇杆）";
+
+/* DualSense touchpad pressed */
+"Touchpad click" = "触摸板按键";
+
+/* Xbox Menu button */
+"Menu ☰" = "菜单 ☰";
+
+/* Xbox View button */
+"View ⧉" = "视图 ⧉";
+
+/* ---- Keyboard keys ---- */
+
+/* Space bar */
+"Space" = "空格";
+
+/* Right-hand modifier key; %@ is e.g. ⇧ Shift */
+"%@ (right)" = "%@（右）";

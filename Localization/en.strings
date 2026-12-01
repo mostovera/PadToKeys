@@ -1,0 +1,132 @@
+/* PadToKeys: en. Keys are the English text in main.m. */
+
+/* ---- Menu bar menu ---- */
+
+/* Button that opens System Settings at Accessibility */
+"Open System Settings" = "Open System Settings";
+
+/* Opens the settings window */
+"Settings…" = "Settings…";
+
+/* Quits the app */
+"Quit" = "Quit";
+
+/* Menu header when no controller is connected */
+"Controller" = "Controller";
+
+/* Grey text right of the controller name */
+"Not working" = "Not working";
+
+/* Accessibility access has not been granted yet */
+"Permission required" = "Permission required";
+
+/* No controller connected */
+"Not connected" = "Not connected";
+
+/* Controller plugged in by cable; the game reads it itself */
+"Paused: connected by USB" = "Paused: connected by USB";
+
+/* Status (log only) */
+"Working" = "Working";
+
+/* ---- Settings window ---- */
+
+/* Window title */
+"Settings" = "Settings";
+
+/* Label before the PlayStation/Xbox choice */
+"Controller type:" = "Controller type:";
+
+/* Button labels follow the connected controller */
+"Automatic" = "Automatic";
+
+/* %@ is Xbox or PlayStation */
+"Automatic (%@)" = "Automatic (%@)";
+
+/* Group header */
+"D-pad" = "D-pad";
+
+/* Group header: Cross/Circle/Square/Triangle or A/B/X/Y */
+"Face buttons" = "Face buttons";
+
+/* Group header */
+"Left stick" = "Left stick";
+
+/* Group header */
+"Right stick" = "Right stick";
+
+/* Group header, Xbox: LB/RB/LT/RT */
+"Bumpers and triggers" = "Bumpers and triggers";
+
+/* Group header, PlayStation: L1/R1/L2/R2 */
+"Shoulders and triggers" = "Shoulders and triggers";
+
+/* Group header: Options, Create, touchpad */
+"Other" = "Other";
+
+/* Button */
+"Reset to defaults" = "Reset to defaults";
+
+/* Tooltip of a key field */
+"Click to assign a key. Right-click to remove it." = "Click to assign a key. Right-click to remove it.";
+
+/* Context menu of a key field */
+"Remove key" = "Remove key";
+
+/* Shown in a key field while waiting for a key */
+"Press a key…" = "Press a key…";
+
+/* ---- Controller buttons ---- */
+
+/* Direction */
+"Up" = "Up";
+
+/* Direction */
+"Down" = "Down";
+
+/* Direction */
+"Left" = "Left";
+
+/* Direction */
+"Right" = "Right";
+
+/* PlayStation button */
+"Cross ✕" = "Cross ✕";
+
+/* PlayStation button */
+"Circle ○" = "Circle ○";
+
+/* PlayStation button */
+"Square □" = "Square □";
+
+/* PlayStation button */
+"Triangle △" = "Triangle △";
+
+/* Pressing the left stick in */
+"L3 (left stick click)" = "L3 (left stick click)";
+
+/* Pressing the right stick in */
+"R3 (right stick click)" = "R3 (right stick click)";
+
+/* Xbox: pressing the left stick in */
+"LS (left stick click)" = "LS (left stick click)";
+
+/* Xbox: pressing the right stick in */
+"RS (right stick click)" = "RS (right stick click)";
+
+/* DualSense touchpad pressed */
+"Touchpad click" = "Touchpad click";
+
+/* Xbox Menu button */
+"Menu ☰" = "Menu ☰";
+
+/* Xbox View button */
+"View ⧉" = "View ⧉";
+
+/* ---- Keyboard keys ---- */
+
+/* Space bar */
+"Space" = "Space";
+
+/* Right-hand modifier key; %@ is e.g. ⇧ Shift */
+"%@ (right)" = "%@ (right)";

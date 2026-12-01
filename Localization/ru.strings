@@ -1,0 +1,132 @@
+/* PadToKeys: ru. Keys are the English text in main.m. */
+
+/* ---- Menu bar menu ---- */
+
+/* Button that opens System Settings at Accessibility */
+"Open System Settings" = "Открыть Системные настройки";
+
+/* Opens the settings window */
+"Settings…" = "Настройки…";
+
+/* Quits the app */
+"Quit" = "Выйти";
+
+/* Menu header when no controller is connected */
+"Controller" = "Джойстик";
+
+/* Grey text right of the controller name */
+"Not working" = "Не работает";
+
+/* Accessibility access has not been granted yet */
+"Permission required" = "Требуется разрешение";
+
+/* No controller connected */
+"Not connected" = "Не подключён";
+
+/* Controller plugged in by cable; the game reads it itself */
+"Paused: connected by USB" = "Пауза: подключён по кабелю";
+
+/* Status (log only) */
+"Working" = "Работает";
+
+/* ---- Settings window ---- */
+
+/* Window title */
+"Settings" = "Настройки";
+
+/* Label before the PlayStation/Xbox choice */
+"Controller type:" = "Тип джойстика:";
+
+/* Button labels follow the connected controller */
+"Automatic" = "Автоматически";
+
+/* %@ is Xbox or PlayStation */
+"Automatic (%@)" = "Автоматически (%@)";
+
+/* Group header */
+"D-pad" = "Крестовина";
+
+/* Group header: Cross/Circle/Square/Triangle or A/B/X/Y */
+"Face buttons" = "Кнопки";
+
+/* Group header */
+"Left stick" = "Левый стик";
+
+/* Group header */
+"Right stick" = "Правый стик";
+
+/* Group header, Xbox: LB/RB/LT/RT */
+"Bumpers and triggers" = "Бамперы и курки";
+
+/* Group header, PlayStation: L1/R1/L2/R2 */
+"Shoulders and triggers" = "Шифты и курки";
+
+/* Group header: Options, Create, touchpad */
+"Other" = "Другие";
+
+/* Button */
+"Reset to defaults" = "Сбросить по умолчанию";
+
+/* Tooltip of a key field */
+"Click to assign a key. Right-click to remove it." = "Нажмите, чтобы назначить клавишу. Правая кнопка мыши — убрать клавишу.";
+
+/* Context menu of a key field */
+"Remove key" = "Убрать клавишу";
+
+/* Shown in a key field while waiting for a key */
+"Press a key…" = "Нажмите клавишу…";
+
+/* ---- Controller buttons ---- */
+
+/* Direction */
+"Up" = "Вверх";
+
+/* Direction */
+"Down" = "Вниз";
+
+/* Direction */
+"Left" = "Влево";
+
+/* Direction */
+"Right" = "Вправо";
+
+/* PlayStation button */
+"Cross ✕" = "Крестик ✕";
+
+/* PlayStation button */
+"Circle ○" = "Кружок ○";
+
+/* PlayStation button */
+"Square □" = "Квадрат □";
+
+/* PlayStation button */
+"Triangle △" = "Треугольник △";
+
+/* Pressing the left stick in */
+"L3 (left stick click)" = "L3 (нажатие левого стика)";
+
+/* Pressing the right stick in */
+"R3 (right stick click)" = "R3 (нажатие правого стика)";
+
+/* Xbox: pressing the left stick in */
+"LS (left stick click)" = "LS (нажатие левого стика)";
+
+/* Xbox: pressing the right stick in */
+"RS (right stick click)" = "RS (нажатие правого стика)";
+
+/* DualSense touchpad pressed */
+"Touchpad click" = "Тачпад (нажатие)";
+
+/* Xbox Menu button */
+"Menu ☰" = "Меню ☰";
+
+/* Xbox View button */
+"View ⧉" = "Просмотр ⧉";
+
+/* ---- Keyboard keys ---- */
+
+/* Space bar */
+"Space" = "Пробел";
+
+/* Right-hand modifier key; %@ is e.g. ⇧ Shift */
+"%@ (right)" = "%@ (правый)";

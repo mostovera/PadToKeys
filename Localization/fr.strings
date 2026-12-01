@@ -1,0 +1,132 @@
+/* PadToKeys: fr. Keys are the English text in main.m. */
+
+/* ---- Menu bar menu ---- */
+
+/* Button that opens System Settings at Accessibility */
+"Open System Settings" = "Ouvrir les Réglages Système";
+
+/* Opens the settings window */
+"Settings…" = "Réglages…";
+
+/* Quits the app */
+"Quit" = "Quitter";
+
+/* Menu header when no controller is connected */
+"Controller" = "Manette";
+
+/* Grey text right of the controller name */
+"Not working" = "Inactif";
+
+/* Accessibility access has not been granted yet */
+"Permission required" = "Autorisation requise";
+
+/* No controller connected */
+"Not connected" = "Non connectée";
+
+/* Controller plugged in by cable; the game reads it itself */
+"Paused: connected by USB" = "En pause : connectée en USB";
+
+/* Status (log only) */
+"Working" = "Actif";
+
+/* ---- Settings window ---- */
+
+/* Window title */
+"Settings" = "Réglages";
+
+/* Label before the PlayStation/Xbox choice */
+"Controller type:" = "Type de manette :";
+
+/* Button labels follow the connected controller */
+"Automatic" = "Automatique";
+
+/* %@ is Xbox or PlayStation */
+"Automatic (%@)" = "Automatique (%@)";
+
+/* Group header */
+"D-pad" = "Croix directionnelle";
+
+/* Group header: Cross/Circle/Square/Triangle or A/B/X/Y */
+"Face buttons" = "Boutons d’action";
+
+/* Group header */
+"Left stick" = "Joystick gauche";
+
+/* Group header */
+"Right stick" = "Joystick droit";
+
+/* Group header, Xbox: LB/RB/LT/RT */
+"Bumpers and triggers" = "Boutons bombés et gâchettes";
+
+/* Group header, PlayStation: L1/R1/L2/R2 */
+"Shoulders and triggers" = "Boutons supérieurs et gâchettes";
+
+/* Group header: Options, Create, touchpad */
+"Other" = "Autres";
+
+/* Button */
+"Reset to defaults" = "Rétablir les valeurs par défaut";
+
+/* Tooltip of a key field */
+"Click to assign a key. Right-click to remove it." = "Cliquez pour attribuer une touche. Clic droit pour la retirer.";
+
+/* Context menu of a key field */
+"Remove key" = "Retirer la touche";
+
+/* Shown in a key field while waiting for a key */
+"Press a key…" = "Tapez une touche…";
+
+/* ---- Controller buttons ---- */
+
+/* Direction */
+"Up" = "Haut";
+
+/* Direction */
+"Down" = "Bas";
+
+/* Direction */
+"Left" = "Gauche";
+
+/* Direction */
+"Right" = "Droite";
+
+/* PlayStation button */
+"Cross ✕" = "Croix ✕";
+
+/* PlayStation button */
+"Circle ○" = "Rond ○";
+
+/* PlayStation button */
+"Square □" = "Carré □";
+
+/* PlayStation button */
+"Triangle △" = "Triangle △";
+
+/* Pressing the left stick in */
+"L3 (left stick click)" = "L3 (clic du joystick gauche)";
+
+/* Pressing the right stick in */
+"R3 (right stick click)" = "R3 (clic du joystick droit)";
+
+/* Xbox: pressing the left stick in */
+"LS (left stick click)" = "LS (clic du joystick gauche)";
+
+/* Xbox: pressing the right stick in */
+"RS (right stick click)" = "RS (clic du joystick droit)";
+
+/* DualSense touchpad pressed */
+"Touchpad click" = "Clic du pavé tactile";
+
+/* Xbox Menu button */
+"Menu ☰" = "Menu ☰";
+
+/* Xbox View button */
+"View ⧉" = "Affichage ⧉";
+
+/* ---- Keyboard keys ---- */
+
+/* Space bar */
+"Space" = "Espace";
+
+/* Right-hand modifier key; %@ is e.g. ⇧ Shift */
+"%@ (right)" = "%@ (droite)";
