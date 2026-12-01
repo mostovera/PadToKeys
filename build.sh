@@ -15,7 +15,8 @@ for f in Localization/*.strings; do
     mkdir -p "$APP/Contents/Resources/$lang.lproj"
     cp "$f" "$APP/Contents/Resources/$lang.lproj/Localizable.strings"
 done
-clang -fobjc-arc -O2 -mmacosx-version-min=12.0 main.m \
+# Universal binary: runs natively on Apple Silicon and Intel Macs.
+clang -fobjc-arc -O2 -mmacosx-version-min=12.0 -arch arm64 -arch x86_64 main.m \
     -framework Cocoa -framework Carbon -framework GameController -framework IOKit -framework ApplicationServices \
     -o "$APP/Contents/MacOS/PadToKeys"
 codesign --force --sign - "$APP"

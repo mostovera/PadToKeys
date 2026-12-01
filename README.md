@@ -47,19 +47,28 @@ It also:
 
 ## Requirements
 
-- macOS 12 or later. Tested on macOS 27.2.1, Apple Silicon (M1 Pro), DualSense over Bluetooth, with a GameMaker game.
-- Xcode Command Line Tools to build: `xcode-select --install`
+- macOS 12 or later, on Apple Silicon or Intel. Tested on macOS 27.2.1, Apple Silicon (M1 Pro), DualSense over Bluetooth, with a GameMaker game.
 
-## Build and run
+## Install
+
+1. Download **PadToKeys-1.0.dmg** from [Releases](https://github.com/mostovera/PadToKeys/releases/latest), open it and drag **PadToKeys** into **Applications**.
+2. Open PadToKeys from Applications. It is not signed with a paid Apple developer account, so the first time macOS says it cannot verify the app. Click **Done**, open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to PadToKeys.
+3. macOS asks for **Accessibility** access. PadToKeys needs it to press keys for the game. Enable it in **System Settings → Privacy & Security → Accessibility → PadToKeys** (**Open System Settings** in its menu opens that page). Every app that presses keys for other apps needs this, however it is installed.
+
+A 🎮 icon appears in the menu bar. PadToKeys speaks English, Russian, German, French, Spanish, Japanese and Simplified Chinese: it uses your Mac's language if it is one of these, and English otherwise. To pick a different language just for PadToKeys, use **System Settings → General → Language & Region → Applications**.
+
+To update, replace the app in Applications with the new version. macOS treats it as a new app, so remove PadToKeys from the Accessibility list with **−** and allow it again.
+
+## Build from source
+
+Needs Xcode Command Line Tools: `xcode-select --install`
 
 ```bash
 bash build.sh
 open PadToKeys.app
 ```
 
-On first launch macOS asks for **Accessibility** access. PadToKeys needs it to press keys for the game. Enable it in **System Settings → Privacy & Security → Accessibility → PadToKeys** (**Open System Settings** in its menu opens that page).
-
-A 🎮 icon appears in the menu bar. PadToKeys speaks English, Russian, German, French, Spanish, Japanese and Simplified Chinese: it uses your Mac's language if it is one of these, and English otherwise. To pick a different language just for PadToKeys, use **System Settings → General → Language & Region → Applications**.
+The build is signed ad hoc, so after every rebuild macOS treats it as a new app and you need to grant Accessibility access again.
 
 ## Using it
 
@@ -69,9 +78,7 @@ The top of the menu shows the controller's name in bold. When PadToKeys is not w
 
 The 🎮 icon in the menu bar is faded while no controller is connected and at full strength once one is.
 
-To start it automatically, add `PadToKeys.app` in **System Settings → General → Login Items**.
-
-Note: the build is signed ad hoc, so after every rebuild macOS treats it as a new app and you need to grant Accessibility access again.
+To start it automatically, add PadToKeys in **System Settings → General → Login Items**.
 
 ## Customizing buttons
 
